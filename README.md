@@ -1,8 +1,10 @@
 <div align="center">
 
-![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=180&section=header&text=Harshit%20Singla&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Aspiring%20AI%2FML%20Engineer&descAlignY=58&descSize=16)
+# Hi, I'm Harshit Singla 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=7AA2F7&center=true&vCenter=true&width=720&lines=Building+practical+full-stack+%26+AI%2FML+applications;Exploring+Machine+Learning%2C+Data+Science+%26+DSA;Open+to+collaborations+and+software+engineering+roles)](https://github.com/Harshit-Singla-001)
+### B.Tech AI & Data Science Student · Aspiring AI/ML Engineer
+
+*Building practical full-stack software, exploring machine learning, and turning ideas into real-world applications.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshit-singla001)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singlaharshit480@gmail.com)
@@ -78,7 +80,11 @@
 
 <div align="center">
 
-![GitHub Contribution Heatmap](https://ghchart.rshah.org/8957e5/Harshit-Singla-001)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshit-Singla-001/Harshit-Singla-001/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshit-Singla-001/Harshit-Singla-001/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Harshit-Singla-001/Harshit-Singla-001/output/pacman-contribution-graph.svg" />
+</picture>
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harshit-Singla-001&theme=tokyonight)
 
@@ -101,7 +107,5 @@ I'm always open to connecting with fellow students, developers, and engineers wo
 <div align="center">
 
 ⭐ *Thanks for visiting my profile! Feel free to explore my repositories.*
-
-![Footer Wave](https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=100&section=footer)
 
 </div>
